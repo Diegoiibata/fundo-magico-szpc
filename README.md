@@ -11,7 +11,7 @@ Você pode ver o projeto em ação aqui: **[[Link para o Deploy](https://diegoii
 
 ## 📸 Screenshot
 
-![Demonstração do Projeto](./demo.gif)
+![Demonstração do Projeto](https://github.com/user-attachments/assets/c53807c8-c7ea-4ff9-8cea-cc4b288ebedb)
 
 
 ## ✨ Funcionalidades
