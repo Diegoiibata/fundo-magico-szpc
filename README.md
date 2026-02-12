@@ -6,6 +6,15 @@ Um projeto de front-end que utiliza o n8n para gerar um fundo mágico (backgroun
 
 ## 🚀 Deploy
 
+> ⚠️ **Observação sobre a automação (n8n)**
+>
+> Este projeto utiliza automações criadas com **n8n** para processar a entrada do usuário.
+> O backend foi originalmente implementado utilizando **n8n Cloud (trial de 14 dias)**.
+>
+> Atualmente, a automação não está ativa online, porém **todo o workflow foi desenvolvido,
+> testado e faz parte da proposta técnica do projeto**, sendo facilmente reativável via
+> **n8n self-hosted**.
+
 Você pode ver o projeto em ação aqui: **[[Link para o Deploy](https://diegoiibata.github.io/fundo-magico-szpc/)]**
 
 
